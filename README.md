@@ -38,7 +38,7 @@ I'm a Mechatronics Engineer from **UTEC** (Lima, Peru), specialized in Intellige
 Comparison of rocker-bogie, tracked and Husky platforms in Gazebo, including a rotating-wedge LiDAR model that reproduces real motion distortion lost in instantaneous 360° scans.
 
 **💡 Multispectral LED irradiance control for pitahaya cultivation**
-Three-channel LED platform (blue / red / far-red) on STM32WB with AS7341/AS7343 spectral sensors. Comparison of PID, SMC and Neuro-Fuzzy controllers (CONTROLO 2026).
+Three-channel LED platform (blue / red / far-red) on STM32WB with AS7341 spectral sensors. Comparison of PID, SMC and Neuro-Fuzzy controllers (CONTROLO 2026).
 
 ## Tech stack
 
