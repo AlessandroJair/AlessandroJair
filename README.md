@@ -67,13 +67,6 @@ Three-channel LED platform (blue / red / far-red) on STM32WB with AS7341/AS7343 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlessandroJair&show_icons=true&hide_border=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlessandroJair&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
 ---
 
 <p align="center">📍 Lima, Peru · 🇵🇪 Spanish (native) · 🇬🇧 English</p>
