@@ -34,17 +34,11 @@ I'm a Mechatronics Engineer from **UTEC** (Lima, Peru), specialized in Intellige
 
 ## Featured projects
 
-**🌀 MotionBlurSim**
-ROS 2 node that simulates realistic image degradation (motion blur) to evaluate how visual SLAM and perception pipelines behave under camera motion.
-
 **🛞 Chassis dynamics vs SLAM quality**
 Comparison of rocker-bogie, tracked and Husky platforms in Gazebo, including a rotating-wedge LiDAR model that reproduces real motion distortion lost in instantaneous 360° scans.
 
 **💡 Multispectral LED irradiance control for pitahaya cultivation**
 Three-channel LED platform (blue / red / far-red) on STM32WB with AS7341/AS7343 spectral sensors. Comparison of PID, SMC and Neuro-Fuzzy controllers (CONTROLO 2026).
-
-**🚁 Onboard person detection for search and rescue**
-YOLO running on a LattePanda carried by a DJI Matrice 4T, with an alert siren for field deployment.
 
 ## Tech stack
 
